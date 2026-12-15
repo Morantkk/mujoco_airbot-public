@@ -2,6 +2,14 @@
 
 Airbot Play 双臂机器人 + G2 夹爪的独立 MuJoCo 仿真环境，从 `robot_control` 中抽取，包含模型、网格和仿真器，不依赖 ROS2 即可运行。
 
+## 三相机标定工位
+
+[启动说明与验证步骤](bench/README.md) · [工位参数](bench/bench.json)
+
+在 Linux 上运行 `pixi run -e web bench`，打开 http://127.0.0.1:18768/ 。此入口使用双臂标定、G2 夹爪和三个 D405 针孔视角。原生 MuJoCo 窗口仍用 `pixi run mujoco` 启动。
+
+![AIRBOT 双臂工位](bench/preview.jpg)
+
 ## 目录
 
 ```text
