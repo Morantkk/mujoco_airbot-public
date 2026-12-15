@@ -1,0 +1,17 @@
+[workspace]
+authors = ["Airbot MuJoCo"]
+channels = ["conda-forge"]
+name = "mujoco_airbot"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+mujoco = "python simulators/run_simulator.py"
+
+[dependencies]
+python = "3.12.*"
+numpy = ">=2.4.3,<3"
+
+[pypi-dependencies]
+mujoco = ">=3.6.0, <4"
+pyyaml = ">=6.0, <7"

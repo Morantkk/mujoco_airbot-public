@@ -1,0 +1,67 @@
+# =========================
+# 通用配置
+# =========================
+# 仿真配置同样要求全部显式写入 YAML，不使用代码默认值兜底。
+package_root: src/robot_description
+temp_dir: .temp
+package_prefix: "package://robot_description/"
+max_stl_faces: 200000
+
+gravity: true
+joint_damping: 0.5
+joint_frictionloss: 0.02
+joint_armature: 0.02
+
+arm_actuator_kp: 500
+arm_actuator_kv: 20
+arm_actuator_force: 800
+
+gripper_actuator_kp: 200
+gripper_actuator_kv: 10
+gripper_actuator_force: 200
+
+joint_cmd_topic: "/mujoco_sim/joint_cmd"
+gripper_cmd_topic: "/mujoco_sim/gripper_cmd"
+joint_states_topic: "/mujoco_sim/joint_states"
+gripper_states_topic: "/mujoco_sim/gripper_states"
+joint_names:
+  [
+    "left_joint1",
+    "left_joint2",
+    "left_joint3",
+    "left_joint4",
+    "left_joint5",
+    "left_joint6",
+    "right_joint1",
+    "right_joint2",
+    "right_joint3",
+    "right_joint4",
+    "right_joint5",
+    "right_joint6",
+  ]
+gripper_names: ["left_gripper", "right_gripper"]
+
+# true: 使用 MuJoCo GUI 原生交互控制；false: 使用 ROS2 话题控制
+enable_gui_control: true
+
+disable_world_contacts: true
+world_collision_keep_keywords: ["table", "desk"]
+
+enable_support_plane: true
+support_plane_z: -0.04
+support_plane_thickness: 0.2
+support_plane_friction: [2.0, 0.05, 0.005]
+support_plane_condim: 6
+
+enable_test_cube: true
+test_cube_size: 0.03
+test_cube_pos: [0.5, 0.0, 0.5]
+test_cube_mass: 0.01
+test_cube_friction: [10.0, 0.1, 0.01]
+test_cube_condim: 6
+
+gripper_finger_friction: [10.0, 0.1, 0.01]
+gripper_finger_condim: 6
+
+robot_name: "airbot_play_dual"
+source_urdf_path: src/robot_description/urdf/airbot_play/dual-arm-with-g2.urdf

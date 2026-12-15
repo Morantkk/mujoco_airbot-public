@@ -1,0 +1,12 @@
+# pixi environments
+.pixi/
+
+# temporary generated model and meshes
+.temp/
+
+# python
+__pycache__/
+*.pyc
+
+# editor
+.vscode/
